@@ -5,6 +5,8 @@
 ------Date----|------Item Changed-------|-------Description of change-----------------------------------------------
 
 ***
+2019-08-28 | HSTR-5233 updated | Raw data from Inventory DB formated from readability
+
 2019-08-28 | HSTR-503 updated | Title edited to BEETHOVEN'S SONATA NO.8, PATHETIQUE for readability
 
 2019-08-28 |  HSTR_5341 updated | Title edited to TCHAIKOVSKY SYMPHONY NO. 5 for readability
