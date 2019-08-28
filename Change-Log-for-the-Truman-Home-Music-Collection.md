@@ -5,9 +5,9 @@
 ------Date----|------Item Changed-------|-------Description of change-----------------------------------------------
 
 ***
- 
+2019-08-28 | HSTR-503 updated | Title edited to BEETHOVEN'S SONATA NO.8, PATHETIQUE for readability
 
-2019-08-28 |  HSTR_5341 updated | Title shortened to TCHAIKOVSKY SYMPHONY NO. 5 for readability
+2019-08-28 |  HSTR_5341 updated | Title edited to TCHAIKOVSKY SYMPHONY NO. 5 for readability
 
 2019-08-20 |  HSTR_4431 updated |  Reference to Frank M. Folson added to Notes 
 
