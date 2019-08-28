@@ -1,6 +1,3 @@
-# Welcome to the Truman Home Music Collection Change Log
-
-
 **Truman Home Music Collection established by the Internet Archive on September 15, 2018** 
 <p>Changes to the Collection are listed with most recent changes first
 
