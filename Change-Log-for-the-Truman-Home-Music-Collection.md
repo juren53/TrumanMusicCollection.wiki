@@ -19,7 +19,7 @@
 
 2018-08-31 |  HSTR_5170 created | BACH & VIVALDI VIOLIN CONCERTOS item created
 
-2018-07-24 | HSTR-5233 created  | La Traviata item created
+2018-07-24 | HSTR-5233 created  | LA TRAVIATA item created
 
 2018-07-02 |  HSTR_5341 created | TCHAIKOVSKY: SYMPHONY NO. 5  item created
 
