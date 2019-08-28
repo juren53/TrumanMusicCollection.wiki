@@ -11,6 +11,8 @@
 
 2019-08-19 |  HSTR_4431 updated |  Publication date of 1956 added
 
+2018-08-31 |  HSTR_4431 created | BEETHOVEN'S SYMPHONY NO.9
+
 2018-06-20 |  HSTR_28844 created | BEETHOVEN'S PIANO TRIO NO. 6 added
 
 
