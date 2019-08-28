@@ -7,11 +7,15 @@
 ***
  
 
+2019-08-28 |  HSTR_5341 updated | Title shortened to TCHAIKOVSKY SYMPHONY NO. 5 for readability
+
 2019-08-20 |  HSTR_4431 updated |  Reference to Frank M. Folson added to Notes 
 
 2019-08-19 |  HSTR_4431 updated |  Publication date of 1956 added
 
 2018-08-31 |  HSTR_4431 created | BEETHOVEN'S SYMPHONY NO.9
+
+2018-07-02 |  HSTR_5341 created | TCHAIKOVSKY: SYMPHONY NO. 5  added
 
 2018-06-20 |  HSTR_28844 created | BEETHOVEN'S PIANO TRIO NO. 6 added
 
