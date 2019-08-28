@@ -5,7 +5,10 @@
 <p>Changes to the Collection are listed with most recent changes first
 
 ***
+------Date----|------Item Changed-------|-------Description of change-----------------------------------------------
 
+***
+ 
 
 2019-08-20 |  HSTR_4431 updated |  Reference to Frank M. Folson added to Notes 
 
