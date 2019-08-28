@@ -5,7 +5,11 @@
 ------Date----|------Item Changed-------|-------Description of change-----------------------------------------------
 
 ***
-2019-08-28 | HSTR-5233 updated | Raw data from Inventory DB formated from readability
+
+
+2019-08-28 | HSTR-5203 updated | Raw data from Inventory DB formatted for readability
+
+2019-08-28 | HSTR-5233 updated | Raw data from Inventory DB formatted for readability
 
 2019-08-28 | HSTR-503 updated | Title edited to BEETHOVEN'S SONATA NO.8, PATHETIQUE for readability
 
@@ -20,6 +24,8 @@
 2018-08-31 |  HSTR_5170 created | BACH & VIVALDI VIOLIN CONCERTOS item created
 
 2018-07-24 | HSTR-5233 created  | LA TRAVIATA item created
+
+2018-07-24 | HSTR-5203 created  | ENCORES BY ARTUR RUBINSTEIN item created
 
 2018-07-02 |  HSTR_5341 created | TCHAIKOVSKY: SYMPHONY NO. 5  item created
 
