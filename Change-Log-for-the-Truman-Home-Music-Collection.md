@@ -7,9 +7,9 @@
 ***
 2019-08-28 | HSTR-5203 updated | Track List added to BEETHOVEN & MOZART VIOLIN SONATAS
 
-2019-08-28 | HSTR-5203 updated | Raw data from Inventory DB formatted for readability
+2019-08-28 | HSTR-5203 updated | Raw data from HSTR Inventory DB formatted for readability
 
-2019-08-28 | HSTR-5233 updated | Raw data from Inventory DB formatted for readability
+2019-08-28 | HSTR-5233 updated | Raw data from HSTR Inventory DB formatted for readability
 
 2019-08-28 | HSTR-503 updated | Title edited to BEETHOVEN'S SONATA NO.8, PATHETIQUE for readability
 
