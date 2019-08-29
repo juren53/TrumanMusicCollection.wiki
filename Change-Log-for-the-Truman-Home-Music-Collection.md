@@ -5,6 +5,8 @@
 ------Date----|------Item Changed-------|-------Description of change-----------------------------------------------
 
 ***
+2019-08-29 | HSTR_5170 updated | Youtube URL added to BACH & VIVALDI VIOLIN CONCERTOS
+
 2019-08-28 | HSTR-5203 updated | Track List added to BEETHOVEN & MOZART VIOLIN SONATAS
 
 2019-08-28 | HSTR-5203 updated | Raw data from HSTR Inventory DB formatted for readability
