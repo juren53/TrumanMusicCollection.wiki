@@ -1,5 +1,6 @@
 **Truman Home Music Collection established by the Internet Archive on September 15, 2018** 
-<p>Changes to the Collection are listed in reverse chronological order [most recent changes at the top]
+<p>Changes to the Collection are listed in reverse chronological order [most recent changes at
+ top]
 
 ***
 ------Date----|------Item Changed-------|-------Description of change-----------------------------------------------
