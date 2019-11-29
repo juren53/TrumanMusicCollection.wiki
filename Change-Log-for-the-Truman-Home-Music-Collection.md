@@ -5,6 +5,8 @@
 ------Date----|------Item Changed-------|-------Description of change-----------------------------------------------
 
 ***
+2019-11-26 | HSTR-5359 updated | 5 audio tracks added to GREAT SONGS OF CHRISTMAS
+
 2019-08-29 | HSTR_5170 updated | Youtube URL added to BACH & VIVALDI VIOLIN CONCERTOS
 
 2019-08-28 | HSTR-5203 updated | Track List added to BEETHOVEN & MOZART VIOLIN SONATAS
