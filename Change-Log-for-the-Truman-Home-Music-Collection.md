@@ -6,6 +6,10 @@
 ------Date----|------Item Changed-------|-------Description of change-----------------------------------------------
 
 ***
+2020-03-02 | HSTR-5102 added   | Ruth Slenczynska - 3 Paganini - Liszt Etudes with audio track
+
+2020-03-02 | HSTR-5182 added   | Ruth Slenczynska's 25 Year Anniversary Collection with audio track
+
 2019-11-26 | HSTR-5359 updated | 5 audio tracks added to GREAT SONGS OF CHRISTMAS
 
 2019-08-29 | HSTR_5170 updated | Youtube URL added to BACH & VIVALDI VIOLIN CONCERTOS
