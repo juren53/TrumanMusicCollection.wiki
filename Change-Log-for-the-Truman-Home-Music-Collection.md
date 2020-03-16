@@ -6,6 +6,8 @@
 ------Date----|------Item Changed-------|-------Description of change-----------------------------------------------
 
 ***
+2020-03-15 | HSTR-4916 added   | Beethoven's 1st Symphony with audio track
+
 2020-03-02 | HSTR-5102 added   | Ruth Slenczynska - 3 Paganini - Liszt Etudes with audio track
 
 2020-03-02 | HSTR-5182 added   | Ruth Slenczynska's 25 Year Anniversary Collection with audio track
