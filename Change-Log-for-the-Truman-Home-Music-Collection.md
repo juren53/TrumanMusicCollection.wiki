@@ -6,6 +6,8 @@
 ------Date----|------Item Changed-------|-------Description of change-----------------------------------------------
 
 ***
+2020-03-18 | HSTR-503 updated  | 3 audio tracks added to Beethoven's Sonata No. 8 Pathetique
+
 2020-03-16 | HSTR-517  added   | BEETHOVEN - SYMPHONY NO.3 with audio track
 
 2020-03-15 | HSTR-4916 added   | BEETHOVEN - SYMPHONY NO.1 with audio track
