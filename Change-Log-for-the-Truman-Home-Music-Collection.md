@@ -6,6 +6,8 @@
 ------Date----|------Item Changed-------|-------Description of change-----------------------------------------------
 
 ***
+2020-12-10 | HSTR-5203 updated | Added a tracklist to this album [from Discogs]
+
 2020-03-21 | HSTR-5356 updated | 3 audio tracks added to Mozart's Piano Concerto No. 18
 
 2020-03-18 | HSTR-503 updated  | 3 audio tracks added to Beethoven's Sonata No. 8 Pathetique
