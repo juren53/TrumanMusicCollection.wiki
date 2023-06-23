@@ -3,7 +3,7 @@
  top]
 
 ***
-------Date----|------Item Changed-------|-------Description of change-----------------------------------------------
+------Date----|------Item Changed-------|-------Description of change----------------------------------
 
 ***
 2020-12-10 | HSTR-5203 updated | Added a tracklist to this album [from Discogs]
